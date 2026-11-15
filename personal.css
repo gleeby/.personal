@@ -1,6 +1,6 @@
 body {
   background-color: #f7f5f0; /* matches the warm parchment tone seamlessly! */
-  background-image: linear-gradient(135deg, rgba(255, 204, 225, 0.75), rgba(204, 241, 255, 0.75) url('pics/realm-riffs.png');
+  background-image: linear-gradient(135deg, rgba(255, 204, 225, 0.75), rgba(204, 241, 255, 0.75), url('pics/realm-riffs.png');
   background-repeat: repeat;
   background-attachment: fixed;
   font-family: caveat;
